@@ -1,0 +1,114 @@
+{
+  "version": "0.1.0",
+  "status": "CLEARED_SYNTHETIC_CODE_ONLY_RELEASE",
+  "license": "MIT",
+  "repository": "https://github.com/ahmedalaqab33-source/trust-rx-synthetic-research",
+  "gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "PASS",
+    "G7": "PASS",
+    "G8": "PASS"
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
+      "bytes": 9
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "40429673a1bbbb1b11b4afe133554731d2f139d6ba084bb3a30c74ba2c2d6f5e",
+      "bytes": 98
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "eabda7148b0c59c57a49b2e900a0dd996d5daf114402b36855e28c1fdf7a2a8f",
+      "bytes": 382
+    },
+    {
+      "path": "DATA_AVAILABILITY.md",
+      "sha256": "2fc9912410799c4afc714c9d2b42df532bed4a9f15223ec9bb367f971cac3d5b",
+      "bytes": 298
+    },
+    {
+      "path": "demo/app.py",
+      "sha256": "8a961d68cfd64b3065a4e6f4a49a622fe492ce4e931ce0e366b2d793dabc1b78",
+      "bytes": 9654
+    },
+    {
+      "path": "demo/index.html",
+      "sha256": "65bee7eb048051d1d58a5727b313c75168decebd2f2a0a8d8d8bea9eeaaeb933",
+      "bytes": 7981
+    },
+    {
+      "path": "demo/p1_engine.py",
+      "sha256": "b7737d3e909e4b8ae3048810210d79bab8626dd882eb68d1cd92dd7c7c5dce8a",
+      "bytes": 5197
+    },
+    {
+      "path": "demo/test_p1.py",
+      "sha256": "cbbb321537d9e3c81a3171406db299a2da0794ea7db857ad24c2f184fed9be46",
+      "bytes": 2788
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "f19b0c1e0a0c30cfbfdb21bb55c6e94370665665b8506024f1b088acddee0ad5",
+      "bytes": 610
+    },
+    {
+      "path": "docs/RELEASE_STATUS.md",
+      "sha256": "7f07a39d2958cf5b0877e4cb93310f3484069483044ccf78d3b572a2957a959f",
+      "bytes": 495
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "sha256": "cc164e777ba35576426f917508a9538c1080b609bf339c535f9fa6e797b6d053",
+      "bytes": 1149
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "7a749c2cffb54e8303122c98dab3dc0c8e390e49cb2fb6a6d64acba2a2cf4797",
+      "bytes": 1090
+    },
+    {
+      "path": "ml/p2a_pipeline.py",
+      "sha256": "e531cad3d774292767d2b799c3febb8c1691305b5d255f718a4b8e16177d33ab",
+      "bytes": 10115
+    },
+    {
+      "path": "ml/requirements.txt",
+      "sha256": "7c0858147d1d6417a13dc2054269aae3cddcb4777b43567768da62bca4127e1c",
+      "bytes": 50
+    },
+    {
+      "path": "README.md",
+      "sha256": "3b0da9c6b3e3ced73cb3637801621a1f4cf6a5a8ac2338149e761fb1602e4b58",
+      "bytes": 5690
+    },
+    {
+      "path": "requirements-ml.lock.txt",
+      "sha256": "e34cb322d0433714d207472cf49a453ce790f4a744672a7e2ca7d0da17d952a0",
+      "bytes": 102
+    },
+    {
+      "path": "SOURCE_PROVENANCE.json",
+      "sha256": "2eba092a721096dfe6d975ca6a8c99cd140dd0c5fee503c71e0bfd3da442d8ca",
+      "bytes": 1860
+    },
+    {
+      "path": "tests/test_demo_boundaries.py",
+      "sha256": "67f68713531721f63bc70160f4f1fb01a3d915166454c5e45402fafdd8263249",
+      "bytes": 1832
+    },
+    {
+      "path": "tests/test_ml_boundaries.py",
+      "sha256": "9265af8c07b4b6530b19ce479ba4da5d36df32452482097caece91be8285f220",
+      "bytes": 1996
+    }
+  ],
+  "manifest_scope": "Every release file except this self-referential manifest; its exact hash is retained in external publication verification."
+}

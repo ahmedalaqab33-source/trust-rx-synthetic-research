@@ -1,0 +1,1 @@
+No clinical records, source dictionaries, clinical aggregate findings, manuscript files or model weights are included. The supported examples use only immutable bundled cases or newly generated invented records. Original TRUST-Rx clinical data are not redistributed or authorized by this package.

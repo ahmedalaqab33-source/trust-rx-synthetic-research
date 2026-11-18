@@ -1,0 +1,48 @@
+{
+  "files": [
+    {
+      "logical_source": "product/P1/TRUST_Rx_AI_P1/app.py",
+      "payload": "demo/app.py",
+      "original_sha256": "e199d1561b3514d742aae5e625903965d1a7006e28219923d1ca508f404c1a11"
+    },
+    {
+      "logical_source": "product/P1/TRUST_Rx_AI_P1/p1_engine.py",
+      "payload": "demo/p1_engine.py",
+      "original_sha256": "b7737d3e909e4b8ae3048810210d79bab8626dd882eb68d1cd92dd7c7c5dce8a"
+    },
+    {
+      "logical_source": "product/P1/TRUST_Rx_AI_P1/index.html",
+      "payload": "demo/index.html",
+      "original_sha256": "704acc08c7006fe8d9f3a50b3922de38757becdc4d9964bcea1a0c238aea7df0"
+    },
+    {
+      "logical_source": "product/P1/TRUST_Rx_AI_P1/test_p1.py",
+      "payload": "demo/test_p1.py",
+      "original_sha256": "cbbb321537d9e3c81a3171406db299a2da0794ea7db857ad24c2f184fed9be46"
+    },
+    {
+      "logical_source": "product/P2A/TRUST_Rx_AI_P2A/p2a_pipeline.py",
+      "payload": "ml/p2a_pipeline.py",
+      "original_sha256": "f0a438aa0d29006fa7ea5ee01de316abd8b32f7b9b9c58938da3bd6dacd18bbb"
+    },
+    {
+      "logical_source": "product/P2A/TRUST_Rx_AI_P2A/requirements.txt",
+      "payload": "ml/requirements.txt",
+      "original_sha256": "7c0858147d1d6417a13dc2054269aae3cddcb4777b43567768da62bca4127e1c"
+    }
+  ],
+  "changes": [
+    "P1 audit writes serialized with BEGIN IMMEDIATE",
+    "P1 free text replaced by fixed synthetic note options",
+    "P2A validates binary labels before conversion, aligned finite probabilities, bounded sample size and unique IDs"
+  ],
+  "private_locators": "Retained only in the author-only assessment; no clinical data included",
+  "new_files": [
+    "tests/test_demo_boundaries.py",
+    "tests/test_ml_boundaries.py",
+    "README.md",
+    "docs/ARCHITECTURE.md",
+    "docs/VALIDATION.md",
+    "requirements-ml.lock.txt"
+  ]
+}

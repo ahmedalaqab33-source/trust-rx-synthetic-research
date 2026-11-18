@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.sqlite*
+*.db
+*.csv
+*.parquet
+*.pkl
+*.joblib
+.env*
+outputs/
