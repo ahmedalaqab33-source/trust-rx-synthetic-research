@@ -36,3 +36,30 @@ Synthetic labels, features and model choice are coupled to the generator. There 
 
 ## Development status, authorship and citation
 Version 0.1.0 is a public code-only MIT release. The owner confirmed exact redistribution authority and satisfaction of applicable institutional/coauthor permissions. Clinical workflows and all original clinical data remain excluded. Prepared for Ahmed Alaqab; original source attribution is documented logically in SOURCE_PROVENANCE.json, with private source locators retained only in the author-only assessment. New concurrency/input-validation/privacy-boundary changes and tests were prepared in this assessment. Use CITATION.cff to cite this bounded software demonstration release. Do not cite the parent manuscript or program as having been reproduced or clinically validated.
+
+## Check the dashboard independently of the ML example
+
+Run the boundary test below before starting the local server. It does not require a model fit. For a timing discrepancy, compare the observation timestamp with the event anchor and record result availability as a separate question. A passing event-time check cannot establish when a clinician could have seen the result.
+
+~~~sh
+python -B tests/test_demo_boundaries.py
+~~~
+
+### Verify the downloaded files
+
+In a fresh checkout, run this optional Python 3.9+ check from the repository root using the standard library. It compares listed files byte for byte, including line endings. It cannot authenticate the manifest itself or detect extra files. Compare the commit with the intended revision independently.
+
+~~~python
+from pathlib import Path
+import hashlib, json
+
+files = json.loads(Path("RELEASE_MANIFEST.json").read_text(encoding="utf-8"))["files"]
+for item in files:
+    path = Path(item["path"])
+    if path.is_absolute() or ".." in path.parts or not path.is_file():
+        raise SystemExit(f"Check path: {path}")
+    data = path.read_bytes()
+    if len(data) != item["bytes"] or hashlib.sha256(data).hexdigest() != item["sha256"]:
+        raise SystemExit(f"Content differs: {path}")
+print(f"Matched {len(files)} listed files")
+~~~
