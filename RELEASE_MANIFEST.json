@@ -108,6 +108,11 @@
       "path": "tests/test_ml_boundaries.py",
       "sha256": "9265af8c07b4b6530b19ce479ba4da5d36df32452482097caece91be8285f220",
       "bytes": 1996
+    },
+    {
+      "path": ".github/workflows/verification.yml",
+      "bytes": 1351,
+      "sha256": "0f007c64cfec77b3033b2a37a20f045e9c28dacbf0b5eb798d0f42d8dad94173"
     }
   ],
   "manifest_scope": "Every release file except this self-referential manifest; its exact hash is retained in external publication verification."

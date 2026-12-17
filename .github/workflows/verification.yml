@@ -1,0 +1,35 @@
+name: Verify public files
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.13'
+      - name: Verify listed release files
+        shell: python
+        run: |
+          import hashlib, json, pathlib, subprocess
+          rows = json.loads(pathlib.Path("RELEASE_MANIFEST.json").read_bytes())["files"]
+          tracked = set(subprocess.check_output(["git", "ls-files"], text=True).splitlines())
+          tracked.remove("RELEASE_MANIFEST.json")
+          if len(rows) != len(tracked) or {r["path"] for r in rows} != tracked:
+              raise SystemExit("Manifest coverage mismatch")
+          for row in rows:
+              data = pathlib.Path(row["path"]).read_bytes()
+              if len(data) != row["bytes"] or hashlib.sha256(data).hexdigest() != row["sha256"]:
+                  raise SystemExit("Content mismatch in " + row["path"])
+      - run: python -B demo/app.py --self-test
+      - run: python -B demo/test_p1.py
+      - run: python -B tests/test_demo_boundaries.py
